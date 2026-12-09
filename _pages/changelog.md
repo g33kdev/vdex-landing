@@ -6,6 +6,19 @@ include_in_header: true
 
 ##  Changelog
 
+### **Version 2.1.0**
+
+What's New:
+
+- Improved email verification: enter the 6-digit code from your email right in the app instead of opening a link
+
+### **Version 2.0.0**
+
+What's New:
+
+- Now requires Android 8.0 or later and iOS 15 or later
+- Fixed the CVE list labeling the last modified date as the published date
+
 ### **Version 1.3.0**
 
 What's New:
